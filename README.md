@@ -6,8 +6,7 @@
 
 <p>Estudante de Análise e Desenvolvimento de Sistemas | UFRN 👨🏻‍💻<p>
 
-<img height="220em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dvsantoss&layout=compact&langs_count=7&theme=dark"/>
-
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dvsantoss&theme=dark)
 
 ### Habilidades tec 🚀
 
