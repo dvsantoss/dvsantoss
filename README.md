@@ -4,8 +4,6 @@
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFFFFF&width=435&lines=Ol%C3%A1+Mundo%2C+Eu+sou+Davi+Santos!+%F0%9F%91%8B" />
   </a>
-
-  <img src="https://user-images.githubusercontent.com/74038190/216122028-c05b52fb-983e-4ee8-8811-6f30cd9ea5d5.png" width="200"/>
 </div>
 
 ### 🚀 Sobre Mim:
