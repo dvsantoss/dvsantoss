@@ -1,5 +1,6 @@
-<div align="center">
 
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&animation=fadeIn&color=0:00bfff,100:0077ff" />
 <div>
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFFFFF&width=435&lines=Ol%C3%A1+Mundo%2C+Eu+sou+Davi+Santos!+%F0%9F%91%8B" />
