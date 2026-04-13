@@ -8,7 +8,11 @@
 
 ### 🚀 Sobre Mim:
 
-<p>Estudante de Análise e Desenvolvimento de Sistemas | UFRN 👨🏻‍💻</p>
+<p>Desenvolvedor no Supermercado Nordestão, atualmente cursando Análise e Desenvolvimento de Sistemas na UFRN 👨🏻‍💻🚀</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=davisantos&label=Profile%20views&color=00bfff&style=plastic" alt="davisantos" />
+</p>
 
 <div>
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dvsantoss&theme=dark" />
