@@ -9,7 +9,7 @@
 
 ### 🚀 Sobre Mim:
 
-<p>Desenvolvedor na UFRN 👨🏻‍💻🚀</p>
+<p>Desenvolvedor da UFRN 👨🏻‍💻🚀</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=davisantos&label=Profile%20views&color=00bfff&style=plastic" alt="davisantos" />
