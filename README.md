@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=header&color=0:E5E7EB,100:8EC5FC" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=header&color=8EC5FC" />
 
 <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dvsantoss&theme=github_dark" />
 <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dvsantoss&theme=github_dark" />
@@ -28,6 +28,6 @@
 <img src="https://img.shields.io/badge/Git-374151?style=flat-square&logo=git&logoColor=8EC5FC" />
 <img src="https://img.shields.io/badge/Bitbucket-374151?style=flat-square&logo=bitbucket&logoColor=8EC5FC" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=80&section=footer&color=0:8EC5FC,100:E5E7EB" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=80&section=footer&color=8EC5FC" />
 
 </div>
