@@ -2,8 +2,8 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=header&color=8EC5FC" />
 
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dvsantoss&theme=github_dark&v=20261204" />
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dvsantoss&theme=github_dark&v=20261204" />
+<img height="150" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" />
+<img height="150" src="./profile-summary-card-output/github_dark/3-stats.svg" />
 
 <br/><br/>
 
